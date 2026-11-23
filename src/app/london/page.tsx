@@ -3,7 +3,7 @@ import { BathroomLandingPage } from "@/components/BathroomLandingPage";
 
 const title = "Bathroom Renovations London";
 const description =
-  "Plan your London bathroom renovation with Maycor. Get a quick range, see what is included, and request a full breakdown from one coordinated team.";
+  "Plan your London bathroom renovation or refurbishment with Maycor. Get a quick range, see what is included, and request a full breakdown from one team of bathroom fitters and installers.";
 
 export const metadata: Metadata = {
   title,

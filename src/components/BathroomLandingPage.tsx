@@ -225,7 +225,7 @@ const included = [
   "Electrical upgrades and testing",
   "Waterproofing and wet-room preparation",
   "Wall and floor tiling",
-  "Sanitaryware, brassware and fittings",
+  "Sanitaryware and brassware installation",
   "Heating, mirrors and accessories",
   "Waste removal and finishing details",
 ];
@@ -490,8 +490,8 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
             <p className="eyebrow">{locality.eyebrow}</p>
             <h1>{locality.h1}</h1>
             <p className="hero-copy">
-              Maycor manages the full renovation: strip-out, plumbing, electrics,
-              waterproofing, tiling, sanitaryware, finishing and waste removal.
+              Maycor manages the full renovation or refurbishment: strip-out, plumbing,
+              electrics, waterproofing, tiling, sanitaryware, finishing and waste removal.
             </p>
             {locality.intro && <p className="hero-copy">{locality.intro}</p>}
             <div className="hero-actions">
@@ -540,14 +540,17 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
             <p className="eyebrow">The Maycor difference</p>
             <h2>A bathroom renovation should not feel like chasing five trades.</h2>
             <p>
-              The best bathroom projects feel controlled from the first visit.
-              Layout, pipe routes, waterproofing, tile setting-out, lighting,
-              ventilation and finishing all need to work together.
+              Whether it is a full bathroom refurbishment or a refit of an
+              existing room, the best projects feel controlled from the first
+              visit. Layout, pipe routes, waterproofing, tile setting-out,
+              lighting, ventilation and finishing all need to work together.
             </p>
             <p>
               That is why this page is built around the estimate first. Once the
               budget range makes sense, the survey can focus on the details that
-              protect the finish and prevent expensive surprises.
+              protect the finish and prevent expensive surprises. As your
+              bathroom contractor, Maycor coordinates the bathroom fitters,
+              installers and every other trade on site as one team.
             </p>
             <div className="story-stats">
               <div>
