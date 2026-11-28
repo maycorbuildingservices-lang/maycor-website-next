@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
-import { PorcelanosaInstallArticle, porcelanosaPhotos } from "@/components/PorcelanosaInstallArticle";
+import { PorcelanosaInstallArticle } from "@/components/PorcelanosaInstallArticle";
 
 const title = "Porcelanosa Bathroom Installation London";
 const description =
   "Porcelanosa bathroom installers in London: tiles, Noken, KRION and Gamadecor fitted by one team. Buy at the showroom or through our trade account. Free site visit.";
 const path = "/porcelanosa-bathroom-installation-london";
-const image = porcelanosaPhotos[0];
+const image = {
+  src: "/images/porcelanosa/porcelanosa-shower-room-clapham.jpg",
+  alt: "Clapham shower room finished in Porcelanosa large-format tiles, by Maycor",
+};
 
 export const metadata: Metadata = {
   title,
