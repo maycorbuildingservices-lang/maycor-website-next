@@ -703,6 +703,11 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
       <section className="brands-section" aria-label="Brands we work with">
         <div className="brands-heading">
           <p className="eyebrow">Brands we work with</p>
+          <p className="brands-note">
+            Planning a Porcelanosa bathroom? See our{" "}
+            <a href="/porcelanosa-bathroom-installation-london"><strong>Porcelanosa bathroom installation</strong></a>{" "}
+            page.
+          </p>
           <div className="page-top-link">
             <a href="#top">Back to top</a>
           </div>
