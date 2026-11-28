@@ -257,7 +257,7 @@ export function PorcelanosaInstallArticle() {
             </div>
             <div className="bp-prose">
               <p>
-                <strong>Maycor Building Contractors</strong> is an independent London bathroom renovation
+                <strong>Maycor Building Contractors</strong>{" "}is an independent London bathroom renovation
                 company that installs Porcelanosa Group products: Porcelanosa wall and floor tiles,
                 Noken sanitaryware and taps, KRION shower trays and basins, Gamadecor vanity units, Butech
                 adhesives and waterproofing, and stone and tiles from L&apos;Antic Colonial, Venis and Urbatek.
@@ -457,6 +457,7 @@ export function PorcelanosaInstallArticle() {
             </WhatsAppLink>
             <p className="bp-cta-links">
               <a href="/london">Bathroom renovations in London</a> ·{" "}
+              <a href="/villeroy-boch-bathroom-installation-london">Villeroy &amp; Boch installation</a> ·{" "}
               <a href="/bathroom-renovation-cost-guide-london">Cost guide</a>
             </p>
           </div>

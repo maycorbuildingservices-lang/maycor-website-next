@@ -704,9 +704,10 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
         <div className="brands-heading">
           <p className="eyebrow">Brands we work with</p>
           <p className="brands-note">
-            Planning a Porcelanosa bathroom? See our{" "}
-            <a href="/porcelanosa-bathroom-installation-london"><strong>Porcelanosa bathroom installation</strong></a>{" "}
-            page.
+            Planning a branded bathroom? See our{" "}
+            <a href="/porcelanosa-bathroom-installation-london"><strong>Porcelanosa</strong></a> and{" "}
+            <a href="/villeroy-boch-bathroom-installation-london"><strong>Villeroy &amp; Boch</strong></a>{" "}
+            installation pages.
           </p>
           <div className="page-top-link">
             <a href="#top">Back to top</a>
