@@ -458,6 +458,7 @@ export function PorcelanosaInstallArticle() {
             <p className="bp-cta-links">
               <a href="/london">Bathroom renovations in London</a> ·{" "}
               <a href="/villeroy-boch-bathroom-installation-london">Villeroy &amp; Boch installation</a> ·{" "}
+              <a href="/duravit-bathroom-installation-london">Duravit installation</a> ·{" "}
               <a href="/bathroom-renovation-cost-guide-london">Cost guide</a>
             </p>
           </div>

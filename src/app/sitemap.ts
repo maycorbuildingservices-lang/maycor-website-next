@@ -24,6 +24,7 @@ const bathroomUrls = [
   { path: "bathroom-renovation-cost-guide-london", priority: 0.9 },
   { path: "porcelanosa-bathroom-installation-london", priority: 0.9 },
   { path: "villeroy-boch-bathroom-installation-london", priority: 0.9 },
+  { path: "duravit-bathroom-installation-london", priority: 0.9 },
 ];
 
 // dental.maycor.co.uk now 301s everything to maycor.co.uk, so nothing to list.
