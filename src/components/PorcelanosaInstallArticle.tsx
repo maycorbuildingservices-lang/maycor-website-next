@@ -8,6 +8,7 @@ import { WhatsAppLink } from "./WhatsAppLink";
  *
  * Proof job: Jay Jennings' shower room, Clapham Common SW4. Porcelanosa wall and floor tiles,
  * vanity furniture and much of the first-fix material (confirmed by Victor 2026-11-28).
+ * Victor confirmed 2026-11-28 he has installed products from all eight group companies.
  * Only the tiles and the vanity are named as Porcelanosa in captions; the brassware, mirror
  * and towel rail are not claimed as Porcelanosa.
  *
@@ -39,7 +40,7 @@ const photo = {
 const keyFacts = [
   ["1973", "Founded in Vila-real, Spain"],
   ["8", "Companies in the Porcelanosa Group"],
-  ["4", "Group brands we install"],
+  ["All 8", "Group brands we install"],
   ["2 ways", "Showroom or our trade account"],
   ["Free", "Site visit and fixed quote"],
 ];
@@ -49,10 +50,10 @@ const groupBrands = [
   { name: "Noken", what: "The group's bathroom brand: WCs, basins, baths, showers and taps.", installs: true },
   { name: "KRION", what: "Solid surface for shower trays, basins and worktops.", installs: true },
   { name: "Gamadecor", what: "Bathroom furniture, vanity units and storage, plus kitchens.", installs: true },
-  { name: "Butech", what: "Installation systems: adhesives, mortars, profiles and waterproofing.", installs: false },
-  { name: "L'Antic Colonial", what: "Natural stone, marble, mosaics and wood.", installs: false },
-  { name: "Venis", what: "Ceramic wall and floor tiles.", installs: false },
-  { name: "Urbatek", what: "Technical porcelain for architecture, inside and out.", installs: false },
+  { name: "Butech", what: "Installation systems: adhesives, mortars, profiles and waterproofing.", installs: true },
+  { name: "L'Antic Colonial", what: "Natural stone, marble, mosaics and wood.", installs: true },
+  { name: "Venis", what: "Ceramic wall and floor tiles.", installs: true },
+  { name: "Urbatek", what: "Technical porcelain for architecture, inside and out.", installs: true },
 ];
 
 const installRows = [
@@ -101,7 +102,7 @@ const process = [
 export const porcelanosaFaqs: [string, string][] = [
   [
     "Are you an official Porcelanosa installer?",
-    "No. Maycor is an independent bathroom renovation contractor, not part of or appointed by Porcelanosa Group. We install Porcelanosa tiles, Noken, KRION and Gamadecor products for clients across London.",
+    "No. Maycor is an independent bathroom renovation contractor, not part of or appointed by Porcelanosa Group. We install products from all eight Porcelanosa Group companies, including Porcelanosa tiles, Noken, KRION, Gamadecor and Butech, for clients across London.",
   ],
   [
     "Can I buy the products at the Porcelanosa showroom myself?",
@@ -258,7 +259,8 @@ export function PorcelanosaInstallArticle() {
               <p>
                 <strong>Maycor Building Contractors</strong> is an independent London bathroom renovation
                 company that installs Porcelanosa Group products: Porcelanosa wall and floor tiles,
-                Noken sanitaryware and taps, KRION shower trays and basins, and Gamadecor vanity units.
+                Noken sanitaryware and taps, KRION shower trays and basins, Gamadecor vanity units, Butech
+                adhesives and waterproofing, and stone and tiles from L&apos;Antic Colonial, Venis and Urbatek.
               </p>
               <ul className="bp-ticks">
                 <li>Full bathroom renovations, not only tiling</li>
@@ -298,7 +300,7 @@ export function PorcelanosaInstallArticle() {
             <div className="bp-heading">
               <p className="eyebrow">The Porcelanosa Group</p>
               <h2>Eight companies, one look</h2>
-              <p>Most of a Porcelanosa bathroom comes from four of them. These are the ones we install.</p>
+              <p>We have installed products from all eight of them, from the tiles and stone to the brassware, furniture and the systems behind the finish.</p>
             </div>
             <div className="bp-brand-grid">
               {groupBrands.map((b) => (
