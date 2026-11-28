@@ -12,7 +12,7 @@ import { WhatsAppLink } from "./WhatsAppLink";
  * seat was removed from one photo (093625723). The flush plate, shower system, bath taps, mirror
  * and towel rail are not named. The area of the house is not recorded, so the page says "London".
  *
- * Images: 9 enhanced photos + 8 frames from the walkthrough video (new images, not used on any
+ * Images: 13 enhanced photos + 4 gently graded frames from the walkthrough video (frames showing the 3D Porcelanosa tile were dropped: the phone video smears its relief) (new images, not used on any
  * other page). Enhancement = light white balance, local contrast, gentle sharpening.
  *
  * Brand facts checked 2026-11-28 (Wikipedia, duravit.com history/brand pages): origins 1817,
@@ -36,11 +36,11 @@ const photo = {
   fromDoor: { src: `${IMG}/duravit-vanity-and-bath-from-door.jpg`, alt: "From the door: the Duravit double vanity in front, the bath on its tiled step behind" },
   mirror: { src: `${IMG}/duravit-double-vanity-mirror.jpg`, alt: "Duravit double basin with two chrome mixer taps under a wide mirror reflecting the towel rail" },
   vanityStep: { src: `${IMG}/duravit-vanity-step-up-bath.jpg`, alt: "Duravit vanity unit with the tiled steps up to the bath alongside" },
-  bathWindow: { src: `${IMG}/duravit-bath-under-window.jpg`, alt: "Duravit bath under the window, set in a platform tiled to match the floor" },
-  bathTaps: { src: `${IMG}/duravit-bath-deck-mounted-taps.jpg`, alt: "Close view of the Duravit bath with deck-mounted mixer, diverter and pull-out handset" },
+  bathAbove: { src: `${IMG}/duravit-bath-and-walk-in-shower-from-above.jpg`, alt: "The Duravit bath from above on its tiled platform, with the walk-in shower and heated towel rail beyond" },
+  fromStep: { src: `${IMG}/duravit-wc-and-towel-rail-from-bath-step.jpg`, alt: "Looking back from the bath step to the Duravit wall-hung WC, vanity and the door to the landing" },
+  wcAbove: { src: `${IMG}/duravit-wall-hung-wc-from-above.jpg`, alt: "Duravit wall-hung WC and vanity seen from above, with the chrome towel rail by the door" },
+  basinWindow: { src: `${IMG}/duravit-double-basin-mirror-window.jpg`, alt: "Duravit double basin and wall-hung vanity under a wide mirror, Porcelanosa wall tiles" },
   shower: { src: `${IMG}/walk-in-shower-black-niche.jpg`, alt: "Walk-in shower with a thermostatic rainfall system and a black recessed niche, Porcelanosa tiles" },
-  bathAbove: { src: `${IMG}/duravit-bath-from-above.jpg`, alt: "The Duravit bath seen from above, running the length of the tiled platform under the window" },
-  fromStep: { src: `${IMG}/duravit-bathroom-from-bath-step.jpg`, alt: "Looking back from the bath step to the Duravit WC, vanity and the door to the landing" },
   doorway: { src: `${IMG}/duravit-bathroom-through-doorway.jpg`, alt: "The bathroom through the open door: Duravit vanity on the right, bath step at the far wall" },
 };
 
@@ -143,7 +143,7 @@ export const duravitFaqs: [string, string][] = [
   ],
 ];
 
-const gallery = [photo.mirror, photo.bathWindow, photo.bathTaps, photo.shower, photo.bathAbove, photo.fromStep, photo.vanityStep, photo.doorway];
+const gallery = [photo.mirror, photo.bathAbove, photo.fromStep, photo.shower, photo.basinWindow, photo.wcAbove, photo.vanityStep, photo.doorway];
 
 export function DuravitInstallArticle() {
   const serviceJsonLd = {
