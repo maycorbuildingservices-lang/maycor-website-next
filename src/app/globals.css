@@ -2628,6 +2628,17 @@ h3 {
   padding: 160px 0 clamp(56px, 8vw, 96px);
 }
 
+.bp-page .eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+@media (min-width: 768px) {
+  .bp-page .eyebrow {
+    font-size: 16px;
+  }
+}
+
 .bp-hero .eyebrow {
   color: var(--sage);
 }

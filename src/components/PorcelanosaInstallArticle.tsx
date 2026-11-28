@@ -129,7 +129,7 @@ export const porcelanosaFaqs: [string, string][] = [
   ],
   [
     "How long does a Porcelanosa bathroom take to install?",
-    "Most full bathrooms take two to four weeks on site once the products are delivered. We confirm the programme in the quote.",
+    "Most full bathrooms take two to four weeks on site once the products are delivered, depending on the size of the room, access and how complex the design is. We confirm the programme in the quote.",
   ],
   [
     "Which areas do you cover?",

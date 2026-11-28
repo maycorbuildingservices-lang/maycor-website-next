@@ -231,9 +231,9 @@ const included = [
 ];
 
 const process = [
-  ["Estimate", "Start with the range so the conversation begins in the right place."],
-  ["Survey", "We inspect access, services, walls, floors, ventilation and layout risks."],
-  ["Breakdown", "You receive a clear scope with what is included and what can change cost."],
+  ["Free estimate", "Start with the range so the conversation begins in the right place."],
+  ["Free site visit", "We inspect access, services, walls, floors, ventilation and layout risks, with no obligation."],
+  ["Free quote", "You receive a clear quote and scope with what is included and what can change cost."],
   ["Build", "One team coordinates the messy middle and keeps the finish under control."],
 ];
 
