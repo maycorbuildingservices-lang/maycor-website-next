@@ -460,6 +460,7 @@ export function DuravitInstallArticle() {
               <a href="/london">Bathroom renovations in London</a> ·{" "}
               <a href="/porcelanosa-bathroom-installation-london">Porcelanosa installation</a> ·{" "}
               <a href="/villeroy-boch-bathroom-installation-london">Villeroy &amp; Boch installation</a> ·{" "}
+              <a href="/lefroy-brooks-bathroom-installation-london">Lefroy Brooks installation</a> ·{" "}
               <a href="/bathroom-renovation-cost-guide-london">Cost guide</a>
             </p>
           </div>

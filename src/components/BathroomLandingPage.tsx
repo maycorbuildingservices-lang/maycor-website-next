@@ -706,8 +706,9 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
           <p className="brands-note">
             Planning a branded bathroom? See our{" "}
             <a href="/porcelanosa-bathroom-installation-london"><strong>Porcelanosa</strong></a>,{" "}
-            <a href="/villeroy-boch-bathroom-installation-london"><strong>Villeroy &amp; Boch</strong></a> and{" "}
-            <a href="/duravit-bathroom-installation-london"><strong>Duravit</strong></a>{" "}
+            <a href="/villeroy-boch-bathroom-installation-london"><strong>Villeroy &amp; Boch</strong></a>,{" "}
+            <a href="/duravit-bathroom-installation-london"><strong>Duravit</strong></a> and{" "}
+            <a href="/lefroy-brooks-bathroom-installation-london"><strong>Lefroy Brooks</strong></a>{" "}
             installation pages. Bought your bathroom online? See how we fit{" "}
             <a href="/victorian-plumbing-bathroom-installation-london"><strong>Victorian Plumbing</strong></a>{" "}
             bathrooms.
