@@ -354,7 +354,7 @@ export function VictorianPlumbingInstallArticle() {
         <section className="bp-band bp-ba-band">
           <div className="bp-wrap bp-heading">
             <p className="eyebrow">Before and after</p>
-            <h2>Same doorway, six weeks apart</h2>
+            <h2>Same doorway, two weeks apart</h2>
             <p>The raised platform, cracked tiles and tired walls on the left; the finished room on the right.</p>
           </div>
           <div className="bp-ba">
