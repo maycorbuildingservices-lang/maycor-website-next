@@ -2894,6 +2894,44 @@ h3 {
   color: var(--white);
 }
 
+.bp-ba {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 6px;
+}
+
+.bp-ba figure {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.bp-ba img {
+  object-fit: cover;
+}
+
+.bp-ba figcaption {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(28, 34, 32, 0.82);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.bp-ba-band .bp-heading {
+  margin-bottom: 28px;
+}
+
 .bp-gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

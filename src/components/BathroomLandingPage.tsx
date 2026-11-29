@@ -708,7 +708,9 @@ export function BathroomLandingPage({ locality = defaultLocality }: { locality?:
             <a href="/porcelanosa-bathroom-installation-london"><strong>Porcelanosa</strong></a>,{" "}
             <a href="/villeroy-boch-bathroom-installation-london"><strong>Villeroy &amp; Boch</strong></a> and{" "}
             <a href="/duravit-bathroom-installation-london"><strong>Duravit</strong></a>{" "}
-            installation pages.
+            installation pages. Bought your bathroom online? See how we fit{" "}
+            <a href="/victorian-plumbing-bathroom-installation-london"><strong>Victorian Plumbing</strong></a>{" "}
+            bathrooms.
           </p>
           <div className="page-top-link">
             <a href="#top">Back to top</a>
