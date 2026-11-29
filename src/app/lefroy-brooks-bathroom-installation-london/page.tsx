@@ -3,7 +3,7 @@ import { LefroyBrooksInstallArticle } from "@/components/LefroyBrooksInstallArti
 
 const title = "Lefroy Brooks Bathroom Installation London";
 const description =
-  "Lefroy Brooks bathroom installers in London: period-style taps, bath mixers, ceiling showers and towel rails fitted in a full renovation, new pipework included. Free site visit.";
+  "Lefroy Brooks installers in London: period taps, bath mixers, ceiling showers and towel rails, fitted in a full renovation with new pipework. Free visit.";
 const path = "/lefroy-brooks-bathroom-installation-london";
 const image = {
   src: "/images/lefroy-brooks/lefroy-brooks-bath-shower-mixer-herringbone-alcove.jpg",
@@ -11,7 +11,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: `${title} | Maycor` },
   description,
   alternates: { canonical: path },
   openGraph: {

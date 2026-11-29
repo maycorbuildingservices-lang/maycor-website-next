@@ -11,7 +11,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: `${title} | Maycor` },
   description,
   alternates: { canonical: path },
   openGraph: {

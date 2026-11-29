@@ -78,7 +78,7 @@ const installRows = [
     id: "bath",
     eyebrow: "Built-in baths",
     title: "A bath set into a tiled step is built like a small room",
-    text: "Here the bath sits inside a platform with a step up from the floor. We framed the platform, supported the bath on its feet and a solid bed, tanked the surround and the step, and tiled the whole thing in the same Porcelanosa tile as the floor, so it reads as one piece.",
+    text: "Here the bath sits inside a platform with a step up from the floor. We framed the platform and supported the bath on its feet and a solid bed. Then we tanked the surround and the step, and tiled the whole thing in the same Porcelanosa tile as the floor, so it reads as one piece.",
     checks: ["Bath fully supported, not hanging on the rim", "Platform and step tanked before tiling", "Waste tested before the platform is closed", "Deck taps set before the tiles go on"],
     image: photo.bathStep,
   },
@@ -86,7 +86,7 @@ const installRows = [
     id: "tiles",
     eyebrow: "Porcelanosa tiles",
     title: "Duravit makes no tiles, so we pair it with Porcelanosa",
-    text: "Duravit covers the sanitaryware and furniture; the walls and floor need a tile maker. In this room large-format Porcelanosa tiles with a linear stone grain run around the walls, with a textured tile on the window wall and a matching tile on the floor and the bath platform.",
+    text: "Duravit covers the sanitaryware and furniture; the walls and floor need a tile maker. In this room large-format Porcelanosa tiles with a linear stone grain run around the walls. A textured tile covers the window wall, and a matching tile runs over the floor and the bath platform.",
     checks: ["Walls flattened for large formats", "Grain running the same way on every wall", "Platform edges finished without bulky trims", "Floor tile carried up the step"],
     image: photo.bathShower,
   },
@@ -127,7 +127,7 @@ export const duravitFaqs: [string, string][] = [
   ],
   [
     "How much does a Duravit bathroom cost to install in London?",
-    "The labour and materials for a complete London bathroom usually come to £6,000 to £20,000+, depending on the room, the layout and how much is moved; the Duravit pieces are on top. You get a fixed price once we have seen the room.",
+    "The labour and materials for a complete London bathroom usually come to £6,000 to £20,000+, depending on the room, the layout and how much is moved. The Duravit pieces are on top. You get a fixed price once we have seen the room.",
   ],
   [
     "How long does the work take?",

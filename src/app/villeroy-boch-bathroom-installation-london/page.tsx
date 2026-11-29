@@ -3,7 +3,7 @@ import { VilleroyBochInstallArticle } from "@/components/VilleroyBochInstallArti
 
 const title = "Villeroy & Boch Bathroom Installation London";
 const description =
-  "Villeroy & Boch bathroom fitters in London: basins, vanity units, wall-hung WCs, shower trays and tiles installed in a full renovation by one team. Free site visit.";
+  "Villeroy & Boch fitters in London: basins, vanity units, wall-hung WCs, shower trays and tiles installed in a full renovation by one team. Free site visit.";
 const path = "/villeroy-boch-bathroom-installation-london";
 const image = {
   src: "/images/villeroy-boch/villeroy-boch-shower-room-london.jpg",
@@ -11,7 +11,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: `${title} | Maycor` },
   description,
   alternates: { canonical: path },
   openGraph: {

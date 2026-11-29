@@ -261,7 +261,7 @@ export function VilleroyBochInstallArticle() {
               <p>
                 <strong>Maycor Building Contractors</strong>{" "}is an independent bathroom renovation company in
                 London that fits Villeroy &amp; Boch washbasins and vanity units, rimless and standard
-                wall-hung WCs, shower trays and wall and floor tiles, and builds everything behind them:
+                wall-hung WCs, shower trays and wall and floor tiles. We also build everything behind them:
                 frames, pipework, tanking and lighting.
               </p>
               <ul className="bp-ticks">
@@ -350,7 +350,7 @@ export function VilleroyBochInstallArticle() {
               <p>
                 One of four bathrooms we renovated in the same family house. A Villeroy &amp; Boch basin on a
                 curved matt black vanity and a low Villeroy &amp; Boch shower tray sit against a wall of dark
-                glazed tiles, with light marble-effect tiles everywhere else. The wall-hung WC and flush
+                glazed tiles. Light marble-effect tiles cover everything else. The wall-hung WC and flush
                 plate are by Grohe. An oval brass mirror, a glass
                 pendant light and two LED-lit niches give the room its warmth.
               </p>

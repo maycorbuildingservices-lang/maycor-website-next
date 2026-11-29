@@ -3,7 +3,7 @@ import { DuravitInstallArticle } from "@/components/DuravitInstallArticle";
 
 const title = "Duravit Bathroom Installation London";
 const description =
-  "Duravit bathroom installers in London: basins, vanity units, wall-hung WCs and baths fitted in a full renovation by one team, with Porcelanosa tiling. Free site visit.";
+  "Duravit installers in London: basins, vanity units, wall-hung WCs and baths fitted in a full renovation by one team, with Porcelanosa tiling. Free visit.";
 const path = "/duravit-bathroom-installation-london";
 const image = {
   src: "/images/duravit/duravit-bath-walk-in-shower-london.jpg",
@@ -11,7 +11,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: `${title} | Maycor` },
   description,
   alternates: { canonical: path },
   openGraph: {

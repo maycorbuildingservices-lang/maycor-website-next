@@ -3,7 +3,7 @@ import { PorcelanosaInstallArticle } from "@/components/PorcelanosaInstallArticl
 
 const title = "Porcelanosa Bathroom Installation London";
 const description =
-  "Porcelanosa bathroom installers in London: tiles, Noken, KRION and Gamadecor fitted by one team. Buy at the showroom or through our trade account. Free site visit.";
+  "Porcelanosa installers in London: tiles, Noken, KRION and Gamadecor fitted by one team, bought at the showroom or via our trade account. Free site visit.";
 const path = "/porcelanosa-bathroom-installation-london";
 const image = {
   src: "/images/porcelanosa/porcelanosa-shower-room-clapham.jpg",
@@ -11,7 +11,7 @@ const image = {
 };
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: `${title} | Maycor` },
   description,
   alternates: { canonical: path },
   openGraph: {

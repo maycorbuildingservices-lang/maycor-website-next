@@ -69,7 +69,7 @@ const installRows = [
     id: "pipework",
     eyebrow: "A new bathroom in an old house",
     title: "This room was a dressing room, so every pipe is new",
-    text: "There was no water, no waste and no soil pipe here to start with. We ran new hot and cold supplies and wastes to every fitting, and the hardest part, a new soil pipe for the WC, went under the floor of the back bedroom and out to the external stack, keeping a steady fall all the way. The bedroom floor was then put back as we found it.",
+    text: "There was no water, no waste and no soil pipe here to start with. We ran new hot and cold supplies and wastes to every fitting. The hardest part was a new soil pipe for the WC: it went under the floor of the back bedroom and out to the external stack, keeping a steady fall all the way. The bedroom floor was then put back as we found it.",
     checks: ["Soil route planned before any floor came up", "Steady fall to the external stack", "Supplies and wastes run to every fitting", "Everything tested before the floors closed"],
     image: photo.full,
   },
@@ -77,7 +77,7 @@ const installRows = [
     id: "brassware",
     eyebrow: "Lefroy Brooks brassware",
     title: "Period taps on modern plumbing behind the wall",
-    text: "Lefroy Brooks pieces look a century old, but they are fitted to today's standards. The cross-head basin taps sit on a twin-basin vanity, the bath shower mixer stands on the bath deck, and a concealed thermostatic valve on the alcove wall runs the ceiling shower. Each one was set from the product drawings, so the handles line up and nothing is off-centre.",
+    text: "Lefroy Brooks pieces look a century old, but they are fitted to today's standards. The cross-head basin taps sit on a twin-basin vanity and the bath shower mixer stands on the bath deck. A concealed thermostatic valve on the alcove wall runs the ceiling shower. Each one was set from the product drawings, so the handles line up and nothing is off-centre.",
     checks: ["Tap holes set from the drawings", "Concealed valve tested before tiling", "Bath mixer square to the niche above", "Nickel finish protected until handover"],
     image: photo.tapsClose,
   },
@@ -85,7 +85,7 @@ const installRows = [
     id: "shower",
     eyebrow: "Ceiling shower over the bath",
     title: "A rain shower in the ceiling needs a plan above it",
-    text: "The square Lefroy Brooks rose sits flush in the ceiling over the bath. Its supply runs above the ceiling to the thermostatic valve, so it was fixed and pressure-tested before the ceiling was boarded, and the rose was centred on the bath, not just on the ceiling.",
+    text: "The square Lefroy Brooks rose sits flush in the ceiling over the bath. Its supply runs above the ceiling to the thermostatic valve, so it was fixed and pressure-tested before the ceiling was boarded. The rose was centred on the bath, not just on the ceiling.",
     checks: ["Supply fixed and tested above the ceiling", "Rose centred over the bath", "Alcove tanked before tiling", "Shower rail set to the bath edge"],
     image: photo.rose,
   },
@@ -93,7 +93,7 @@ const installRows = [
     id: "tiles",
     eyebrow: "Herringbone tiling",
     title: "We plan herringbone from the middle of the wall outwards",
-    text: "The sage-green herringbone wraps the bath alcove, with a long recessed niche built into the pattern. A pattern this busy shows the smallest slip, so we marked the middle of the back wall first, worked the niche and both edges out from that point, then finished the bath with a marble-effect deck and a painted panelled front.",
+    text: "The sage-green herringbone wraps the bath alcove, with a long recessed niche built into the pattern. A pattern this busy shows the smallest slip. So we marked the middle of the back wall first and worked the niche and both edges out from that point. Then we finished the bath with a marble-effect deck and a painted panelled front.",
     checks: ["Pattern started from the middle of the wall", "Niche sized to whole tiles", "Clean mitres at every corner", "Panelled bath front painted to match the joinery"],
     image: photo.niche,
   },
@@ -114,7 +114,7 @@ export const lefroyBrooksFaqs: [string, string][] = [
   ],
   [
     "Can you turn a dressing room or bedroom into a bathroom?",
-    "Yes, and our Lefroy Brooks project was exactly that. The key question is where the WC soil pipe can go: we find a route to the stack with a proper fall, then run new supplies and wastes to every fitting.",
+    "Yes, and our Lefroy Brooks project was exactly that. The key question is where the WC soil pipe can go. We find a route to the stack with a proper fall, then run new supplies and wastes to every fitting.",
   ],
   [
     "Do I need good water pressure for a Lefroy Brooks ceiling shower?",
@@ -296,7 +296,7 @@ export function LefroyBrooksInstallArticle() {
             <p>
               Its collections are named after the decade they draw on, such as{" "}
               <strong>1900 Classic</strong>, the French-inspired <strong>1910 La Chapelle</strong> and the
-              Art Deco <strong>1930 Mackintosh</strong>, which makes it a natural choice for Victorian,
+              Art Deco <strong>1930 Mackintosh</strong>. That makes it a natural choice for Victorian,
               Edwardian and Georgian homes, and for anyone who wants a bathroom that won&apos;t date.
             </p>
           </div>
@@ -355,10 +355,8 @@ export function LefroyBrooksInstallArticle() {
               <p className="eyebrow">Our Lefroy Brooks project</p>
               <h2>Sage herringbone bathroom, Fulham SW6</h2>
               <p>
-                A former dressing room in a period house, turned into a bathroom from scratch. Lefroy
-                Brooks nickel cross-head taps on a twin-basin vanity with reeded doors, a Lefroy Brooks bath
-                shower mixer and ceiling shower over a marble-topped panelled bath, and matching towel rails,
-                all set against sage-green herringbone tiles, glass wall lights and a wide mirror.
+                A former dressing room in a period house, turned into a bathroom from scratch. It has Lefroy Brooks nickel cross-head taps on a twin-basin vanity with reeded doors, a Lefroy Brooks bath
+                shower mixer and ceiling shower over a marble-topped panelled bath, plus matching towel rails. Around them are sage-green herringbone tiles, glass wall lights and a wide mirror.
               </p>
             </div>
             <dl className="bp-project-facts">

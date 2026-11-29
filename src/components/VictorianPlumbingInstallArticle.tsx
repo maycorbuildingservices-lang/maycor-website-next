@@ -86,7 +86,7 @@ const installRows = [
     id: "shower",
     eyebrow: "Shower",
     title: "A tray, not a wet room, with the valve hidden in the wall",
-    text: "The client chose a low anti-slip stone tray and an Arezzo sliding enclosure with a brass frame. The Bristan valve is concealed, so the pipework was fixed and pressure-tested before the wall was closed, and the enclosure was set to the finished tiles so the door glides without catching.",
+    text: "The client chose a low anti-slip stone tray and an Arezzo sliding enclosure with a brass frame. The Bristan valve is concealed, so the pipework was fixed and pressure-tested before the wall was closed. The enclosure was then set to the finished tiles so the door glides without catching.",
     checks: ["Tray level on its raised frame", "Concealed valve tested before boarding", "Enclosure square to the tiles", "Silicone only once everything is dry"],
     image: photo.tray,
   },
@@ -94,7 +94,7 @@ const installRows = [
     id: "fittings",
     eyebrow: "Basin, mirror and brass",
     title: "Brushed brass only works if every piece lines up",
-    text: "The tap, shower, towel rail and accessories are all brushed brass, so anything off-centre shows. We set the wall-hung vanity, the Arezzo countertop basin and the illuminated Toreno mirror cabinet on one centre line, wired the cabinet's shaver socket in, and fitted the towel rail to the heating.",
+    text: "The tap, shower, towel rail and accessories are all brushed brass, so anything off-centre shows. We set the wall-hung vanity, the Arezzo countertop basin and the illuminated Toreno mirror cabinet on one centre line. Then we wired in the cabinet's shaver socket and fitted the towel rail to the heating.",
     checks: ["Vanity, basin and cabinet on one centre line", "Shaver supply for the mirror cabinet", "Towel rail on the heating circuit", "Accessories fixed into solid backing"],
     image: photo.basin,
   },
@@ -115,7 +115,7 @@ export const victorianPlumbingFaqs: [string, string][] = [
   ],
   [
     "Will you fit a bathroom I bought from Victorian Plumbing?",
-    "Yes. Our project on this page is exactly that: the client ordered the Arezzo basin, tap, WC and shower enclosure, the Toreno mirror cabinet and towel rail, and the floor tiles online, and we carried out the whole renovation around them.",
+    "Yes. Our project on this page is exactly that: the client ordered the Arezzo basin, tap, WC and shower enclosure, the Toreno mirror cabinet and towel rail, and the floor tiles online. We carried out the whole renovation around them.",
   ],
   [
     "Should I order before or after your site visit?",
@@ -268,8 +268,7 @@ export function VictorianPlumbingInstallArticle() {
             <div className="bp-prose">
               <p>
                 <strong>Maycor Building Contractors</strong>{" "}fits bathrooms bought from Victorian Plumbing
-                across London. Victorian Plumbing sells online and does not install, so you buy the
-                products and we carry out the full renovation: strip-out, floor, walls, plumbing,
+                across London. Victorian Plumbing sells online and does not install. You buy the products and we carry out the full renovation: strip-out, floor, walls, plumbing,
                 electrics, tiling and fitting every piece you ordered.
               </p>
               <ul className="bp-ticks">
@@ -376,8 +375,7 @@ export function VictorianPlumbingInstallArticle() {
               <p className="eyebrow">Our Victorian Plumbing project</p>
               <h2>Brushed brass shower room, third-floor flat, SW8</h2>
               <p>
-                The client wanted a warm, travertine-style room with brushed brass throughout, and ordered
-                most of it from Victorian Plumbing: an Arezzo countertop basin, tap, close-coupled WC and
+                The client wanted a warm, travertine-style room with brushed brass throughout. Most of it came from Victorian Plumbing: an Arezzo countertop basin, tap, close-coupled WC and
                 sliding shower enclosure, a Toreno LED mirror cabinet and towel rail, and Berwick anti-slip
                 floor tiles. We rebuilt the floor, the walls and the services, and fitted it all.
               </p>

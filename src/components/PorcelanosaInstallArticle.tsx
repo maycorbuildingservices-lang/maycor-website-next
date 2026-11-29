@@ -61,7 +61,7 @@ const installRows = [
     id: "tiles",
     eyebrow: "Porcelanosa tiles",
     title: "Large-format tiles need a flat, sound wall",
-    text: "Big porcelain tiles show every bump. Before tiling we check the walls and floor with a long straight edge and correct them, choose the adhesive for the tile and the base, and make sure each tile is fully bedded with no hollow spots.",
+    text: "Big porcelain tiles show every bump. Before tiling we check the walls and floor with a long straight edge and correct them. Then we choose the adhesive for the tile and the base, and make sure each tile is fully bedded with no hollow spots.",
     checks: ["Walls and floor flattened first", "Full adhesive cover, back-buttered tiles", "Levelling clips on big formats", "Layout set out so cuts fall where you won't see them"],
     image: photo.window,
   },
@@ -258,7 +258,7 @@ export function PorcelanosaInstallArticle() {
             <div className="bp-prose">
               <p>
                 <strong>Maycor Building Contractors</strong>{" "}is an independent London bathroom renovation
-                company that installs Porcelanosa Group products: Porcelanosa wall and floor tiles,
+                company that installs Porcelanosa Group products. That covers Porcelanosa wall and floor tiles,
                 Noken sanitaryware and taps, KRION shower trays and basins, Gamadecor vanity units, Butech
                 adhesives and waterproofing, and stone and tiles from L&apos;Antic Colonial, Venis and Urbatek.
               </p>
