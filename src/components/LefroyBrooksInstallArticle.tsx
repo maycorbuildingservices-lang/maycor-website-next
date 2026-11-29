@@ -465,7 +465,8 @@ export function LefroyBrooksInstallArticle() {
               <a href="/london">Bathroom renovations in London</a> ·{" "}
               <a href="/porcelanosa-bathroom-installation-london">Porcelanosa installation</a> ·{" "}
               <a href="/villeroy-boch-bathroom-installation-london">Villeroy &amp; Boch installation</a> ·{" "}
-              <a href="/duravit-bathroom-installation-london">Duravit installation</a>
+              <a href="/duravit-bathroom-installation-london">Duravit installation</a> ·{" "}
+              <a href="/grohe-bathroom-installation-london">Grohe installation</a>
             </p>
           </div>
         </section>

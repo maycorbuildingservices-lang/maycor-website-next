@@ -460,7 +460,8 @@ export function PorcelanosaInstallArticle() {
               <a href="/villeroy-boch-bathroom-installation-london">Villeroy &amp; Boch installation</a> ·{" "}
               <a href="/duravit-bathroom-installation-london">Duravit installation</a> ·{" "}
               <a href="/lefroy-brooks-bathroom-installation-london">Lefroy Brooks installation</a> ·{" "}
-              <a href="/bathroom-renovation-cost-guide-london">Cost guide</a>
+              <a href="/bathroom-renovation-cost-guide-london">Cost guide</a> ·{" "}
+              <a href="/grohe-bathroom-installation-london">Grohe installation</a>
             </p>
           </div>
         </section>
