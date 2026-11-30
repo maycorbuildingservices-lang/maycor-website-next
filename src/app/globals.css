@@ -1469,7 +1469,7 @@ h3 {
 
 .accreditations-eyebrow {
   margin-bottom: 20px;
-  color: #ffffff;
+  color: var(--ink);
   font-size: 15px;
 }
 
@@ -1505,7 +1505,7 @@ h3 {
 
 .brands-section .eyebrow {
   margin-bottom: 0;
-  color: #ffffff;
+  color: var(--ink);
 }
 
 @media (min-width: 768px) {
@@ -3243,11 +3243,11 @@ h3 {
   margin: 0;
   flex: 1;
   font-size: 15px;
-  color: rgba(255, 255, 255, 0.85);
+  color: var(--ink);
 }
 
 .brands-note a {
-  color: #ffffff;
+  color: var(--ink);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
